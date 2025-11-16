@@ -1,0 +1,13 @@
+[package]
+name = "rock_paper_scissors"
+edition = "2024.beta"
+
+[dependencies]
+One = { git = "https://github.com/one-chain-labs/onechain.git", subdir = "crates/sui-framework/packages/one-framework", rev = "main" }
+
+[addresses]
+rock_paper_scissors = "0x0"
+
+[dev-dependencies]
+
+[dev-addresses]
